@@ -1,0 +1,25 @@
+tag v0.211.0
+commit 172ff79b4a4a80255f0e8bab4585b245bfb5a411
+published_at 2026-12-28T14:40:01Z
+author github-actions[bot]
+prerelease false
+asset ckb_v0.211.0_aarch64-apple-darwin-portable.zip 27847071 9a7dd30552e75e77e315763061b503732485afc4094b3736ae6741a48966945c
+asset ckb_v0.211.0_aarch64-apple-darwin-portable.zip.asc 870 3659d8b153d6ecd6f1e8a2dba5231c748cf949d4f587f1da2a8a195e58a36fb6
+asset ckb_v0.211.0_aarch64-apple-darwin.zip 27847033 96a0f01ad3e76deea9e0afa77ff47e09915920859365be72a9e4b8899d60c427
+asset ckb_v0.211.0_aarch64-apple-darwin.zip.asc 870 b18cc87081bad879415c5dafb4ad9b6822a1e44ef4ffa89ef6ec53cddb3e6e46
+asset ckb_v0.211.0_aarch64-unknown-linux-gnu.tar.gz 33194116 b1948d1465cf7ddb618b0bc30e11be42f33edb0f961395835ab0ebfebb991f32
+asset ckb_v0.211.0_aarch64-unknown-linux-gnu.tar.gz.asc 833 cc35f18659a01ae04071a04aafab49faf9bde316638b75018b07c670abb39276
+asset ckb_v0.211.0_x86_64-apple-darwin-portable.zip 29140921 f76cb5677e67c8f4d3d34c3069f3aa9a7a4a232ca0040175bfc40b831d28cec9
+asset ckb_v0.211.0_x86_64-apple-darwin-portable.zip.asc 870 79e82e2fceec948a32b971d03e0f1e5f8ce7509d15901577da5fbf430e24d2be
+asset ckb_v0.211.0_x86_64-apple-darwin.zip 29136027 a3085a7fab442edbb7f00c875ca3903163aa5f2136e47d34028a792548b5459e
+asset ckb_v0.211.0_x86_64-apple-darwin.zip.asc 870 7563204f9289d94dc343e5a36b05945ae66bab3f656b4ae36774310365d9ac23
+asset ckb_v0.211.0_x86_64-pc-windows-msvc.zip 27551362 62ecd85999240848e83f29df1445fe7fccebadb924faf00d6400f395b50d0dad
+asset ckb_v0.211.0_x86_64-pc-windows-msvc.zip.asc 833 db8dbcbe5439f6a2daf1e62ad8ce873d6630dfe250725184f6b071e4976e7c0c
+asset ckb_v0.211.0_x86_64-unknown-centos-gnu-portable.tar.gz 33026794 b677650e73a7ecc0b6799ca34cd29e8ed228499240f98017ad89f38dd5a106bb
+asset ckb_v0.211.0_x86_64-unknown-centos-gnu-portable.tar.gz.asc 833 aaa83bebb84ce3b41f136f9fe955b06d96123453544940a936807892dfe32957
+asset ckb_v0.211.0_x86_64-unknown-centos-gnu.tar.gz 33070750 a91f950171c83cd2f8798eba13596005c275c247f60556677a616604464c2307
+asset ckb_v0.211.0_x86_64-unknown-centos-gnu.tar.gz.asc 833 fbc6b9e5472258cd5332a406e3ac5fd627cd841e1ef29d42a2431e59266114e0
+asset ckb_v0.211.0_x86_64-unknown-linux-gnu-portable.tar.gz 33176124 26a7ddf64fc94a0c55394c21440326292ba7935e53de47233a6f343a8fa6687c
+asset ckb_v0.211.0_x86_64-unknown-linux-gnu-portable.tar.gz.asc 833 0270bf00e09596157ac2ae046bf9465303e5a1b9ed7a1c40ef55ea495007d630
+asset ckb_v0.211.0_x86_64-unknown-linux-gnu.tar.gz 33224486 a751dca346db97a9f78718238adaa12c830a849608804824396debb869b247b7
+asset ckb_v0.211.0_x86_64-unknown-linux-gnu.tar.gz.asc 833 1addd5a671edebc6a5c953192b919d347b2dbc42753af9f6191a38f0974b3ff9

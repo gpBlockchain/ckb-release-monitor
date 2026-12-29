@@ -1,0 +1,82 @@
+{
+  "digest": "sha256:b63a77154d2976ba94f17e1f785a9e1ca2237934e36409a885aefa8a0f4060a3",
+  "platforms": {
+    "linux/amd64": {
+      "config": {
+        "digest": "sha256:56fb96b79ac7dce557da1b74849d944c0d3dfa00e03015dc5d5309828413597e",
+        "mediaType": "application/vnd.docker.container.image.v1+json",
+        "size": 3646
+      },
+      "digest": "sha256:fd4ef83fe7255f8fa0fdc470a3bceb6bc7d7bc227ae4a08b481c00219bcdc17c",
+      "layers": [
+        {
+          "digest": "sha256:e573979f5081f39d8f12d1ebe77f347a662dbc42b84c785396daaeca6f9d0b6d",
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "size": 28583629
+        },
+        {
+          "digest": "sha256:408776bbb2c13ca029cb91d50cf0128ace2a00e79651504233b00986c153fe64",
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "size": 4342
+        },
+        {
+          "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "size": 32
+        },
+        {
+          "digest": "sha256:49175faedb9a8cdc02a8a90641b71b00f44d8504d3b07d2e25b1ec3b34e9201e",
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "size": 23075528
+        },
+        {
+          "digest": "sha256:d59a9cd2325fd2d7ee2c3e5465a50a7677d227fed1f8f368bece00ba34a191b8",
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "size": 141
+        }
+      ]
+    },
+    "linux/arm64": {
+      "config": {
+        "digest": "sha256:074cccdb0db5d0234114f6e22eb9a6157d0af33a48cf8e4f0a322da3d22f780f",
+        "mediaType": "application/vnd.docker.container.image.v1+json",
+        "size": 3743
+      },
+      "digest": "sha256:3b21c5a214332911f94e09053a3fb04677d15200348501965e13a726a37596ba",
+      "layers": [
+        {
+          "digest": "sha256:1d0ec1f7c4a7b50234a6cedf102270d045d296c725dcb79cb445006d136a81a1",
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "size": 27810367
+        },
+        {
+          "digest": "sha256:79b1767c144f349ca0a86978eae27126152ce3147bd97d4b6d5c9c27bf6f2cc0",
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "size": 4344
+        },
+        {
+          "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "size": 32
+        },
+        {
+          "digest": "sha256:b76c6dd9bdf01c577c7ae43d0a3d0a229c1fd498f077cb7c2978e3ca2760e427",
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "size": 2017641
+        },
+        {
+          "digest": "sha256:e4403e167318e616f50740c7059c1a09d55deeaf7138c9d9293e569622116747",
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "size": 23195117
+        },
+        {
+          "digest": "sha256:f112ceff9e419b92451f6813b09533d366cbd55757724e5713f5144dc5e7e823",
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "size": 141
+        }
+      ]
+    }
+  },
+  "repository": "nervos/ckb",
+  "tag": "v0.211.0"
+}
