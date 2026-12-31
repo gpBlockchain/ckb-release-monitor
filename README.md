@@ -10,7 +10,8 @@ Non-draft releases (incl. prereleases) published in the last `MONITOR_DAYS` (def
 每个 release 记录在 `baseline/<tag>.txt` / Per release recorded in `baseline/<tag>.txt`: tag → commit SHA (annotated tags dereferenced), published_at, author, prerelease flag, and per-asset name / size / **sha256**. If the release ships a checksum file, computed hashes are also verified against it.
 
 - 没有基线（新版本）→ 自动开一个带 `new-baseline` 标签的 PR，需人工审核，不会自动合并。/ No baseline → PR labeled `new-baseline` (no auto-merge).
-- 有任何差异（哈希变化、附件增删、tag 被移动、checksum 不匹配）→ job 失败，发送 Discord 告警（如果设置了 webhook），并在本仓库开或更新以 tag 为标题的 issue。/ Any diff → job fails, Discord alert (if configured), issue opened/updated per tag.
+- 有任何差异（哈希变化、附件增删、tag 被移动、checksum 不匹配）→ job 失败，发送 Discord 告警（如果设置了 webhook）并 @ `802020984097734656`，同时在本仓库开或更新以 tag 为标题的 issue。/ Any diff → job fails, Discord alert (if configured) mentioning `802020984097734656`, issue opened/updated per tag.
+- 其他导致任务失败的错误，例如新基线 PR 创建失败，也会发 Discord 并 @ 同一用户。这类错误不会因此新开完整性 issue。/ Other job failures, such as failing to open the baseline PR, also notify Discord and mention the same user. They do not open an integrity issue.
 
 ## 本地运行 / Run locally (one command)
 ```
@@ -25,7 +26,7 @@ MONITOR_DAYS=365 ./scripts/check.sh
 - 只能发现发布*之后*的篡改。如果发布时就已被投毒，需要靠审核新基线 PR 时的交叉核对来发现。/ Only detects post-publication tampering; poisoning at release time must be caught when reviewing the new-baseline PR.
 
 ## 设置 Discord 告警 / Discord webhook
-Settings → Secrets and variables → Actions → New repository secret: `DISCORD_WEBHOOK` = webhook URL. 不设置也能跑，只是不发 Discord 告警（issue 照常创建）。/ Optional; skipped if unset.
+Settings → Secrets and variables → Actions → New repository secret: `DISCORD_WEBHOOK` = webhook URL. 不设置也能跑，只是不发 Discord 告警（完整性差异的 issue 照常创建）。任务失败时的 Discord 消息会 @ `802020984097734656`。/ Optional; skipped if unset. Failure notifications mention Discord user `802020984097734656`.
 ```
 gh secret set DISCORD_WEBHOOK -R gpBlockchain/ckb-release-monitor
 ```
